@@ -1,0 +1,62 @@
+experimento,checagem,ok,detalhe,fatal
+A,circuito reproduz cos θ,True,erro máx 2.2e-16,True
+A,parameter-shift exato (< 1e-9),True,erro máx 1.1e-16,True
+A,regra de 4 avaliações exata no polinômio trigonométrico,True,erro máx 8.9e-16,True
+A,circuito com 3 autovalores: regra de 4 avaliações exata,True,erro máx 1.3e-15,True
+A,"espectro de Fourier contém apenas frequências 0,1,2",True,"|c_1|=0.491, |c_2|=0.326, máx(|c_k|, k≥3)=1.1e-16",True
+A,desvio-padrão do shift segue 1/sqrt(N) previsto (±15%),True,"medido/teoria = [1.031, 1.028, 0.951]",False
+B,diagonalização: E0 = −√2,True,E0=-1.414213562373,True
+B,paisagem do circuito = cos θ + sin θ,True,,True
+B,"primeiro passo: E1 = −cos 0,2 − sin 0,2",True,E1=-1.178736,True
+B,limite variacional E(θ_k) ≥ E0 em todas as iterações,True,,True
+B,erro final < 1e-6,True,"erro=2.22e-16, θ=3.926991 (5π/4=3.926991)",True
+C,"[H,P]=0 e [G,P]=0",True,,True
+C,"álgebra su(2): [YZ,ZZ]=2i XI, [ZZ,XI]=2i YZ, [XI,YZ]=2i ZZ",True,,True
+C,"bloco H+ = [[−J,−2h],[−2h,J]]",True,,True
+C,G|Φ+> = i|Ψ+>,True,,True
+C,mínimo global está no setor P=+1 e vale −sqrt(J²+4h²),True,"espectro total [-2.236068, -1.0, 1.0, 2.236068], setor + [-2.236068, 2.236068]",True
+C,E(θ) = −J cos θ − 2h sin θ em 20 ângulos aleatórios,True,erro máx 8.9e-16,True
+C,E′(θ) por parameter-shift = J sin θ − 2h cos θ,True,erro máx 8.9e-16,True
+C,<P> = 1 ao longo do ansatz,True,desvio máx 8.9e-16,True
+D,variância local = 1/(8n²) (±2%),True,,False
+D,variância global = (1/8)(3/8)^(n−1) nos tamanhos confiáveis (±3 erros-padrão previstos),True,"razões [0.997, 1.002, 0.995, 0.986, 1.015, 0.931]",False
+D,"inclinação global compatível com ln(3/8) (±0,02)",True,,False
+E,"canal ZZ: completude, traço, hermiticidade e positividade (tol 1e-10)",True,,True
+E,Kraus do canal ZZ comutam com P = X⊗X,True,,True
+E,default.mixed reproduz a matriz densidade de referência,True,erro máx 5.6e-16,True
+E,E_p(θ) = −J cos θ − 2h(1−2p)^m sin θ,True,erro máx 1.6e-15,True
+E,parameter-shift em θ com p fixo reproduz E′_p,True,erro máx 1.3e-15,True
+E,coerência <Φ+|ρ|Ψ+> = (1−2p)^m sin θ / 2,True,erro máx 2.8e-16,True
+E,<P> = 1 preservado pelo canal,True,desvio máx 1.6e-15,True
+E,"∂E/∂p = 4h sin θ (função afim em p, m=1)",True,,True
+E,amplitude damping: completude e não unitalidade E(I) ≠ I,True,"E(I) = diag(1.30, 0.70)",True
+E,canal ZZ é unital: E(I) = I,True,,True
+F,n=2: strings de Pauli = matriz esparsa,True,,True
+F,"n=2: [H, P] = 0 com P = ΠX",True,,True
+F,n=2: circuito = exp(−iβΣX)exp(−iγΣZZ) (ordem e fatores de ângulo),True,|<ref|circ>| = 1.000000000000,True
+F,n=2: <P> = 1 no ansatz,True,,True
+F,n=2: energia do circuito = <ψ|H|ψ>,True,,True
+F,n=4: strings de Pauli = matriz esparsa,True,,True
+F,"n=4: [H, P] = 0 com P = ΠX",True,,True
+F,n=4: circuito = exp(−iβΣX)exp(−iγΣZZ) (ordem e fatores de ângulo),True,|<ref|circ>| = 1.000000000000,True
+F,n=4: <P> = 1 no ansatz,True,,True
+F,n=4: energia do circuito = <ψ|H|ψ>,True,,True
+F,n=2: E0 = −sqrt(J²+4h²),True,,True
+F,eigsh esparso = eigh denso para n ≤ 10,True,,True
+G,fecho próprio (projeção) = qml.lie_closure nos casos cruzados,True,,True
+G,Ising por termo: dim = n(2n−1) = dim so(2n) (férmions livres),True,"[6, 15, 28, 45, 66]",True
+G,local genérico: dim = 4^n − 1 = dim su(2^n) e não conserva P,True,"[15, 63, 255]",True
+G,pool {Y_iZ_j} comuta com P,True,,True
+H,"bomba de Bell: completude e [B_k, X⊗X] = 0 para γ ∈ {0, 0,02, 0,1, 1}",True,,True
+H,bomba de Bell é não unital: E(I) = I + γ(|Φ+><Φ+| − |Ψ+><Ψ+|),True,,True
+H,"|Φ+>, |Φ−>, |Ψ−> são pontos fixos; |Ψ+> → (1−γ)|Ψ+><Ψ+| + γ|Φ+><Φ+|",True,,True
+H,p=0 e γ=0 reduzem os canais à identidade,True,,True
+H,"energia: simulador = default.mixed nos 4 braços (n=4,6)",True,desvio máx 4.4e-16,True
+H,gradiente adjunto = backprop do default.mixed,True,desvio máx 2.9e-15,True
+H,gradiente adjunto = parameter-shift por ocorrência com canais (n=4),True,desvio máx 1.8e-15,True
+H,gradiente adjunto = diferenças finitas centrais (ε=1e-5),True,desvio máx 4.0e-10,True
+H,braço A: default.qubit = default.mixed,True,desvio máx 3.3e-16,True
+H,"traço 1, positividade e <P> = 1 em todos os braços",True,desvio máx de <P>: 2.1e-15,True
+J,<P> = 1 ao final de todos os treinos,True,,False
+J,gap ≥ 0 em todos os treinos (limite variacional para estados mistos),True,,True
+K,RSS máximo abaixo do limite piloto de 8 GiB,True,0.45 GiB,False

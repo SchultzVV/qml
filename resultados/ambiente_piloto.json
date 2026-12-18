@@ -1,0 +1,21 @@
+{
+ "modo":"piloto",
+ "semente":20261217,
+ "python":"3.12.16",
+ "plataforma":"Linux-7.0.0-48-generic-x86_64-with-glibc2.43",
+ "cpus":16,
+ "rss_max_gib":0.448,
+ "tempo_total_s":902.8,
+ "pennylane":"0.45.1",
+ "pennylane-lightning":"0.45.0",
+ "numpy":"2.2.6",
+ "scipy":"1.17.1",
+ "pandas":"2.3.3",
+ "matplotlib":"3.11.2",
+ "autograd":"1.8.0",
+ "qiskit":"2.6.3",
+ "qiskit-aer":"0.17.2",
+ "qiskit-ibm-runtime":"0.45.1",
+ "amazon-braket-sdk":"1.128.2",
+ "mitiq":"1.1.0"
+}
