@@ -1,0 +1,1203 @@
+[
+ {
+  "arxiv": "0803.1463",
+  "versao": "0803.1463v3",
+  "ano": "2008",
+  "autores": [
+   "B. Kraus",
+   "H. P. Büchler",
+   "S. Diehl",
+   "A. Kantian",
+   "A. Micheli",
+   "P. Zoller"
+  ],
+  "titulo": "Preparation of Entangled States by Quantum Markov Processes",
+  "doi": "10.1103/PhysRevA.78.042307",
+  "periodico": "Phys. Rev. A 78, 042307 (2008)",
+  "arquivo": "2008_Kraus_0803.1463.pdf"
+ },
+ {
+  "arxiv": "0803.1447",
+  "versao": "0803.1447v2",
+  "ano": "2008",
+  "autores": [
+   "Frank Verstraete",
+   "Michael M. Wolf",
+   "J. Ignacio Cirac"
+  ],
+  "titulo": "Quantum computation, quantum state engineering, and quantum phase transitions driven by dissipation",
+  "doi": null,
+  "periodico": "Nature Physics 5, 633 - 636 (2009)",
+  "arquivo": "2008_Verstraete_0803.1447.pdf"
+ },
+ {
+  "arxiv": "1304.3061",
+  "versao": "1304.3061v1",
+  "ano": "2013",
+  "autores": [
+   "Alberto Peruzzo",
+   "Jarrod McClean",
+   "Peter Shadbolt",
+   "Man-Hong Yung",
+   "Xiao-Qi Zhou",
+   "Peter J. Love",
+   "Alán Aspuru-Guzik",
+   "Jeremy L. O'Brien"
+  ],
+  "titulo": "A variational eigenvalue solver on a quantum processor",
+  "doi": "10.1038/ncomms5213",
+  "periodico": "Nature Communications, 5:4213, (2014)",
+  "arquivo": "2013_Peruzzo_1304.3061.pdf"
+ },
+ {
+  "arxiv": "1411.4028",
+  "versao": "1411.4028v1",
+  "ano": "2014",
+  "autores": [
+   "Edward Farhi",
+   "Jeffrey Goldstone",
+   "Sam Gutmann"
+  ],
+  "titulo": "A Quantum Approximate Optimization Algorithm",
+  "doi": null,
+  "periodico": null,
+  "arquivo": "2014_Farhi_1411.4028.pdf"
+ },
+ {
+  "arxiv": "1509.04279",
+  "versao": "1509.04279v1",
+  "ano": "2015",
+  "autores": [
+   "Jarrod R. McClean",
+   "Jonathan Romero",
+   "Ryan Babbush",
+   "Alán Aspuru-Guzik"
+  ],
+  "titulo": "The theory of variational hybrid quantum-classical algorithms",
+  "doi": "10.1088/1367-2630/18/2/023023",
+  "periodico": "New J. Phys. 18 (2016) 023023",
+  "arquivo": "2015_McClean_1509.04279.pdf"
+ },
+ {
+  "arxiv": "1507.08969",
+  "versao": "1507.08969v2",
+  "ano": "2015",
+  "autores": [
+   "D. Wecker",
+   "M. B. Hastings",
+   "M. Troyer"
+  ],
+  "titulo": "Towards Practical Quantum Variational Algorithms",
+  "doi": "10.1103/PhysRevA.92.042303",
+  "periodico": "Phys. Rev. A 92, 042303 (2015)",
+  "arquivo": "2015_Wecker_1507.08969.pdf"
+ },
+ {
+  "arxiv": "1612.02058",
+  "versao": "1612.02058v3",
+  "ano": "2016",
+  "autores": [
+   "Kristan Temme",
+   "Sergey Bravyi",
+   "Jay M. Gambetta"
+  ],
+  "titulo": "Error mitigation for short-depth quantum circuits",
+  "doi": "10.1103/PhysRevLett.119.180509",
+  "periodico": "Phys. Rev. Lett. 119, 180509 (2017)",
+  "arquivo": "2016_Temme_1612.02058.pdf"
+ },
+ {
+  "arxiv": "1704.05018",
+  "versao": "1704.05018v2",
+  "ano": "2017",
+  "autores": [
+   "Abhinav Kandala",
+   "Antonio Mezzacapo",
+   "Kristan Temme",
+   "Maika Takita",
+   "Markus Brink",
+   "Jerry M. Chow",
+   "Jay M. Gambetta"
+  ],
+  "titulo": "Hardware-efficient Variational Quantum Eigensolver for Small Molecules and Quantum Magnets",
+  "doi": "10.1038/nature23879",
+  "periodico": "Nature 549, 242 (2017)",
+  "arquivo": "2017_Kandala_1704.05018.pdf"
+ },
+ {
+  "arxiv": "1811.04968",
+  "versao": "1811.04968v4",
+  "ano": "2018",
+  "autores": [
+   "Ville Bergholm",
+   "Josh Izaac",
+   "Maria Schuld",
+   "Christian Gogolin",
+   "Shahnawaz Ahmed",
+   "Vishnu Ajith",
+   "M. Sohaib Alam",
+   "Guillermo Alonso-Linaje",
+   "B. AkashNarayanan",
+   "Ali Asadi",
+   "Juan Miguel Arrazola",
+   "Utkarsh Azad",
+   "Sam Banning",
+   "Carsten Blank",
+   "Thomas R Bromley",
+   "Benjamin A. Cordier",
+   "Jack Ceroni",
+   "Alain Delgado",
+   "Olivia Di Matteo",
+   "Amintor Dusko",
+   "Tanya Garg",
+   "Diego Guala",
+   "Anthony Hayes",
+   "Ryan Hill",
+   "Aroosa Ijaz",
+   "Theodor Isacsson",
+   "David Ittah",
+   "Soran Jahangiri",
+   "Prateek Jain",
+   "Edward Jiang",
+   "Ankit Khandelwal",
+   "Korbinian Kottmann",
+   "Robert A. Lang",
+   "Christina Lee",
+   "Thomas Loke",
+   "Angus Lowe",
+   "Keri McKiernan",
+   "Johannes Jakob Meyer",
+   "J. A. Montañez-Barrera",
+   "Romain Moyard",
+   "Zeyue Niu",
+   "Lee James O'Riordan",
+   "Steven Oud",
+   "Ashish Panigrahi",
+   "Chae-Yeun Park",
+   "Daniel Polatajko",
+   "Nicolás Quesada",
+   "Chase Roberts",
+   "Nahum Sá",
+   "Isidor Schoch",
+   "Borun Shi",
+   "Shuli Shu",
+   "Sukin Sim",
+   "Arshpreet Singh",
+   "Ingrid Strandberg",
+   "Jay Soni",
+   "Antal Száva",
+   "Slimane Thabet",
+   "Rodrigo A. Vargas-Hernández",
+   "Trevor Vincent",
+   "Nicola Vitucci",
+   "Maurice Weber",
+   "David Wierichs",
+   "Roeland Wiersema",
+   "Moritz Willmann",
+   "Vincent Wong",
+   "Shaoming Zhang",
+   "Nathan Killoran"
+  ],
+  "titulo": "PennyLane: Automatic differentiation of hybrid quantum-classical computations",
+  "doi": null,
+  "periodico": null,
+  "arquivo": "2018_Bergholm_1811.04968.pdf"
+ },
+ {
+  "arxiv": "1812.11173",
+  "versao": "1812.11173v2",
+  "ano": "2018",
+  "autores": [
+   "Harper R. Grimsley",
+   "Sophia E. Economou",
+   "Edwin Barnes",
+   "Nicholas J. Mayhall"
+  ],
+  "titulo": "An adaptive variational algorithm for exact molecular simulations on a quantum computer",
+  "doi": "10.1038/s41467-019-10988-2",
+  "periodico": "Nature Communications 10, 3007 (2019)",
+  "arquivo": "2018_Grimsley_1812.11173.pdf"
+ },
+ {
+  "arxiv": "1803.00026",
+  "versao": "1803.00026v4",
+  "ano": "2018",
+  "autores": [
+   "Wen Wei Ho",
+   "Timothy H. Hsieh"
+  ],
+  "titulo": "Efficient variational simulation of non-trivial quantum states",
+  "doi": "10.21468/SciPostPhys.6.3.029",
+  "periodico": "SciPost Phys. 6, 029 (2019)",
+  "arquivo": "2018_Ho_1803.00026.pdf"
+ },
+ {
+  "arxiv": "1803.11173",
+  "versao": "1803.11173v1",
+  "ano": "2018",
+  "autores": [
+   "Jarrod R. McClean",
+   "Sergio Boixo",
+   "Vadim N. Smelyanskiy",
+   "Ryan Babbush",
+   "Hartmut Neven"
+  ],
+  "titulo": "Barren plateaus in quantum neural network training landscapes",
+  "doi": "10.1038/s41467-018-07090-4",
+  "periodico": "Nature Communications, Volume 9, Article Number: 4812 (2018)",
+  "arquivo": "2018_McClean_1803.11173.pdf"
+ },
+ {
+  "arxiv": "1803.00745",
+  "versao": "1803.00745v3",
+  "ano": "2018",
+  "autores": [
+   "Kosuke Mitarai",
+   "Makoto Negoro",
+   "Masahiro Kitagawa",
+   "Keisuke Fujii"
+  ],
+  "titulo": "Quantum Circuit Learning",
+  "doi": "10.1103/PhysRevA.98.032309",
+  "periodico": "Phys. Rev. A 98, 032309 (2018)",
+  "arquivo": "2018_Mitarai_1803.00745.pdf"
+ },
+ {
+  "arxiv": "1811.11184",
+  "versao": "1811.11184v1",
+  "ano": "2018",
+  "autores": [
+   "Maria Schuld",
+   "Ville Bergholm",
+   "Christian Gogolin",
+   "Josh Izaac",
+   "Nathan Killoran"
+  ],
+  "titulo": "Evaluating analytic gradients on quantum hardware",
+  "doi": "10.1103/PhysRevA.99.032331",
+  "periodico": "Phys. Rev. A 99, 032331 (2019)",
+  "arquivo": "2018_Schuld_1811.11184.pdf"
+ },
+ {
+  "arxiv": "1905.13311",
+  "versao": "1905.13311v1",
+  "ano": "2019",
+  "autores": [
+   "Gavin E. Crooks"
+  ],
+  "titulo": "Gradients of parameterized quantum gates using the parameter-shift rule and gate decomposition",
+  "doi": null,
+  "periodico": null,
+  "arquivo": "2019_Crooks_1905.13311.pdf"
+ },
+ {
+  "arxiv": "1904.10910",
+  "versao": "1904.10910v3",
+  "ano": "2019",
+  "autores": [
+   "Bryan T. Gard",
+   "Linghua Zhu",
+   "George S. Barron",
+   "Nicholas J. Mayhall",
+   "Sophia E. Economou",
+   "Edwin Barnes"
+  ],
+  "titulo": "Efficient Symmetry-Preserving State Preparation Circuits for the Variational Quantum Eigensolver Algorithm",
+  "doi": "10.1038/s41534-019-0240-1",
+  "periodico": "npj Quantum Inf 6, 10 (2020)",
+  "arquivo": "2019_Gard_1904.10910.pdf"
+ },
+ {
+  "arxiv": "1903.05076",
+  "versao": "1903.05076v3",
+  "ano": "2019",
+  "autores": [
+   "Edward Grant",
+   "Leonard Wossnig",
+   "Mateusz Ostaszewski",
+   "Marcello Benedetti"
+  ],
+  "titulo": "An initialization strategy for addressing barren plateaus in parametrized quantum circuits",
+  "doi": "10.22331/q-2019-12-09-214",
+  "periodico": "Quantum 3, 214 (2019)",
+  "arquivo": "2019_Grant_1903.05076.pdf"
+ },
+ {
+  "arxiv": "1909.09083",
+  "versao": "1909.09083v3",
+  "ano": "2019",
+  "autores": [
+   "Jonas M. Kübler",
+   "Andrew Arrasmith",
+   "Lukasz Cincio",
+   "Patrick J. Coles"
+  ],
+  "titulo": "An Adaptive Optimizer for Measurement-Frugal Variational Algorithms",
+  "doi": "10.22331/q-2020-05-11-263",
+  "periodico": "Quantum 4, 263 (2020)",
+  "arquivo": "2019_Kubler_1909.09083.pdf"
+ },
+ {
+  "arxiv": "1912.13146",
+  "versao": "1912.13146v2",
+  "ano": "2019",
+  "autores": [
+   "Kazuhiro Seki",
+   "Tomonori Shirakawa",
+   "Seiji Yunoki"
+  ],
+  "titulo": "Symmetry-adapted variational quantum eigensolver",
+  "doi": "10.1103/PhysRevA.101.052340",
+  "periodico": "Phys. Rev. A 101, 052340 (2020)",
+  "arquivo": "2019_Seki_1912.13146.pdf"
+ },
+ {
+  "arxiv": "1909.02108",
+  "versao": "1909.02108v3",
+  "ano": "2019",
+  "autores": [
+   "James Stokes",
+   "Josh Izaac",
+   "Nathan Killoran",
+   "Giuseppe Carleo"
+  ],
+  "titulo": "Quantum Natural Gradient",
+  "doi": "10.22331/q-2020-05-25-269",
+  "periodico": "Quantum 4, 269 (2020)",
+  "arquivo": "2019_Stokes_1909.02108.pdf"
+ },
+ {
+  "arxiv": "1910.01155",
+  "versao": "1910.01155v3",
+  "ano": "2019",
+  "autores": [
+   "Ryan Sweke",
+   "Frederik Wilde",
+   "Johannes Meyer",
+   "Maria Schuld",
+   "Paul K. Faehrmann",
+   "Barthélémy Meynard-Piganeau",
+   "Jens Eisert"
+  ],
+  "titulo": "Stochastic gradient descent for hybrid quantum-classical optimization",
+  "doi": "10.22331/q-2020-08-31-314",
+  "periodico": "Quantum 4, 314 (2020)",
+  "arquivo": "2019_Sweke_1910.01155.pdf"
+ },
+ {
+  "arxiv": "1911.10205",
+  "versao": "1911.10205v2",
+  "ano": "2019",
+  "autores": [
+   "Ho Lun Tang",
+   "V. O. Shkolnikov",
+   "George S. Barron",
+   "Harper R. Grimsley",
+   "Nicholas J. Mayhall",
+   "Edwin Barnes",
+   "Sophia E. Economou"
+  ],
+  "titulo": "qubit-ADAPT-VQE: An adaptive algorithm for constructing hardware-efficient ansatze on a quantum processor",
+  "doi": "10.1103/PRXQuantum.2.020310",
+  "periodico": "PRX Quantum 2, 020310 (2021)",
+  "arquivo": "2019_Tang_1911.10205.pdf"
+ },
+ {
+  "arxiv": "2011.12245",
+  "versao": "2011.12245v2",
+  "ano": "2020",
+  "autores": [
+   "Andrew Arrasmith",
+   "M. Cerezo",
+   "Piotr Czarnik",
+   "Lukasz Cincio",
+   "Patrick J. Coles"
+  ],
+  "titulo": "Effect of barren plateaus on gradient-free optimization",
+  "doi": "10.22331/q-2021-10-05-558",
+  "periodico": "Quantum 5, 558 (2021)",
+  "arquivo": "2020_Arrasmith_2011.12245.pdf"
+ },
+ {
+  "arxiv": "2005.10299",
+  "versao": "2005.10299v2",
+  "ano": "2020",
+  "autores": [
+   "Leonardo Banchi",
+   "Gavin E. Crooks"
+  ],
+  "titulo": "Measuring Analytic Gradients of General Quantum Evolution with the Stochastic Parameter Shift Rule",
+  "doi": "10.22331/q-2021-01-25-386",
+  "periodico": "Quantum 5, 386 (2021)",
+  "arquivo": "2020_Banchi_2005.10299.pdf"
+ },
+ {
+  "arxiv": "2001.00550",
+  "versao": "2001.00550v3",
+  "ano": "2020",
+  "autores": [
+   "M. Cerezo",
+   "Akira Sone",
+   "Tyler Volkoff",
+   "Lukasz Cincio",
+   "Patrick J. Coles"
+  ],
+  "titulo": "Cost Function Dependent Barren Plateaus in Shallow Parametrized Quantum Circuits",
+  "doi": "10.1038/s41467-021-21728-w",
+  "periodico": "Nature Communications 12, 1791 (2021)",
+  "arquivo": "2020_Cerezo_2001.00550.pdf"
+ },
+ {
+  "arxiv": "2012.09265",
+  "versao": "2012.09265v2",
+  "ano": "2020",
+  "autores": [
+   "M. Cerezo",
+   "Andrew Arrasmith",
+   "Ryan Babbush",
+   "Simon C. Benjamin",
+   "Suguru Endo",
+   "Keisuke Fujii",
+   "Jarrod R. McClean",
+   "Kosuke Mitarai",
+   "Xiao Yuan",
+   "Lukasz Cincio",
+   "Patrick J. Coles"
+  ],
+  "titulo": "Variational Quantum Algorithms",
+  "doi": "10.1038/s42254-021-00348-9",
+  "periodico": "Nature Reviews Physics 3, 625-644 (2021)",
+  "arquivo": "2020_Cerezo_2012.09265.pdf"
+ },
+ {
+  "arxiv": "2009.05532",
+  "versao": "2009.05532v1",
+  "ano": "2020",
+  "autores": [
+   "Daniel Stilck Franca",
+   "Raul Garcia-Patron"
+  ],
+  "titulo": "Limitations of optimization algorithms on noisy quantum devices",
+  "doi": "10.1038/s41567-021-01356-3",
+  "periodico": null,
+  "arquivo": "2020_Franca_2009.05532.pdf"
+ },
+ {
+  "arxiv": "2009.02823",
+  "versao": "2009.02823v1",
+  "ano": "2020",
+  "autores": [
+   "Tyson Jones",
+   "Julien Gacon"
+  ],
+  "titulo": "Efficient calculation of gradients in classical simulations of variational quantum algorithms",
+  "doi": null,
+  "periodico": null,
+  "arquivo": "2020_Jones_2009.02823.pdf"
+ },
+ {
+  "arxiv": "2009.04417",
+  "versao": "2009.04417v4",
+  "ano": "2020",
+  "autores": [
+   "Ryan LaRose",
+   "Andrea Mari",
+   "Sarah Kaiser",
+   "Peter J. Karalekas",
+   "Andre A. Alves",
+   "Piotr Czarnik",
+   "Mohamed El Mandouh",
+   "Max H. Gordon",
+   "Yousef Hindy",
+   "Aaron Robertson",
+   "Purva Thakre",
+   "Misty Wahl",
+   "Danny Samuel",
+   "Rahul Mistri",
+   "Maxime Tremblay",
+   "Nick Gardner",
+   "Nathaniel T. Stemen",
+   "Nathan Shammah",
+   "William J. Zeng"
+  ],
+  "titulo": "Mitiq: A software package for error mitigation on noisy quantum computers",
+  "doi": "10.22331/q-2022-08-11-774",
+  "periodico": "Quantum 6, 774 (2022)",
+  "arquivo": "2020_LaRose_2009.04417.pdf"
+ },
+ {
+  "arxiv": "2008.06517",
+  "versao": "2008.06517v2",
+  "ano": "2020",
+  "autores": [
+   "Andrea Mari",
+   "Thomas R. Bromley",
+   "Nathan Killoran"
+  ],
+  "titulo": "Estimating the gradient and higher-order derivatives on quantum hardware",
+  "doi": "10.1103/PhysRevA.103.012405",
+  "periodico": "Phys. Rev. A 103, 012405 (2021)",
+  "arquivo": "2020_Mari_2008.06517.pdf"
+ },
+ {
+  "arxiv": "2011.10530",
+  "versao": "2011.10530v2",
+  "ano": "2020",
+  "autores": [
+   "Alexey Uvarov",
+   "Jacob Biamonte"
+  ],
+  "titulo": "On barren plateaus and cost function locality in variational quantum algorithms",
+  "doi": "10.1088/1751-8121/abfac7",
+  "periodico": "Journal of Physics A: Mathematical and Theoretical 54 (24), 245301 (2021)",
+  "arquivo": "2020_Uvarov_2011.10530.pdf"
+ },
+ {
+  "arxiv": "2007.14384",
+  "versao": "2007.14384v6",
+  "ano": "2020",
+  "autores": [
+   "Samson Wang",
+   "Enrico Fontana",
+   "M. Cerezo",
+   "Kunal Sharma",
+   "Akira Sone",
+   "Lukasz Cincio",
+   "Patrick J. Coles"
+  ],
+  "titulo": "Noise-Induced Barren Plateaus in Variational Quantum Algorithms",
+  "doi": "10.1038/s41467-021-27045-6",
+  "periodico": "Nature Communications 12, 6961 (2021)",
+  "arquivo": "2020_Wang_2007.14384.pdf"
+ },
+ {
+  "arxiv": "2008.02941",
+  "versao": "2008.02941v2",
+  "ano": "2020",
+  "autores": [
+   "Roeland Wiersema",
+   "Cunlu Zhou",
+   "Yvette de Sereville",
+   "Juan Felipe Carrasquilla",
+   "Yong Baek Kim",
+   "Henry Yuen"
+  ],
+  "titulo": "Exploring entanglement and optimization within the Hamiltonian Variational Ansatz",
+  "doi": "10.1103/PRXQuantum.1.020319",
+  "periodico": "PRX Quantum 1, 020319 (2020)",
+  "arquivo": "2020_Wiersema_2008.02941.pdf"
+ },
+ {
+  "arxiv": "2101.07267",
+  "versao": "2101.07267v2",
+  "ano": "2021",
+  "autores": [
+   "Lennart Bittel",
+   "Martin Kliesch"
+  ],
+  "titulo": "Training variational quantum algorithms is NP-hard",
+  "doi": "10.1103/PhysRevLett.127.120502",
+  "periodico": "Phys. Rev. Lett. 127, 120502 (2021)",
+  "arquivo": "2021_Bittel_2101.07267.pdf"
+ },
+ {
+  "arxiv": "2101.02138",
+  "versao": "2101.02138v2",
+  "ano": "2021",
+  "autores": [
+   "Zoë Holmes",
+   "Kunal Sharma",
+   "M. Cerezo",
+   "Patrick J. Coles"
+  ],
+  "titulo": "Connecting ansatz expressibility to gradient magnitudes and barren plateaus",
+  "doi": "10.1103/PRXQuantum.3.010313",
+  "periodico": "PRX Quantum 3, 010313, Published 24 January 2022",
+  "arquivo": "2021_Holmes_2101.02138.pdf"
+ },
+ {
+  "arxiv": "2105.14377",
+  "versao": "2105.14377v3",
+  "ano": "2021",
+  "autores": [
+   "Martin Larocca",
+   "Piotr Czarnik",
+   "Kunal Sharma",
+   "Gopikrishnan Muraleedharan",
+   "Patrick J. Coles",
+   "M. Cerezo"
+  ],
+  "titulo": "Diagnosing Barren Plateaus with Tools from Quantum Optimal Control",
+  "doi": "10.22331/q-2022-09-29-824",
+  "periodico": "Quantum 6, 824 (2022)",
+  "arquivo": "2021_Larocca_2105.14377.pdf"
+ },
+ {
+  "arxiv": "2111.05176",
+  "versao": "2111.05176v3",
+  "ano": "2021",
+  "autores": [
+   "Jules Tilly",
+   "Hongxiang Chen",
+   "Shuxiang Cao",
+   "Dario Picozzi",
+   "Kanav Setia",
+   "Ying Li",
+   "Edward Grant",
+   "Leonard Wossnig",
+   "Ivan Rungger",
+   "George H. Booth",
+   "Jonathan Tennyson"
+  ],
+  "titulo": "The Variational Quantum Eigensolver: a review of methods and best practices",
+  "doi": "10.1016/j.physrep.2022.08.003",
+  "periodico": null,
+  "arquivo": "2021_Tilly_2111.05176.pdf"
+ },
+ {
+  "arxiv": "2107.12390",
+  "versao": "2107.12390v3",
+  "ano": "2021",
+  "autores": [
+   "David Wierichs",
+   "Josh Izaac",
+   "Cody Wang",
+   "Cedric Yen-Yu Lin"
+  ],
+  "titulo": "General parameter-shift rules for quantum gradients",
+  "doi": "10.22331/q-2022-03-30-677",
+  "periodico": "Quantum 6, 677 (2022)",
+  "arquivo": "2021_Wierichs_2107.12390.pdf"
+ },
+ {
+  "arxiv": "2205.05786",
+  "versao": "2205.05786v2",
+  "ano": "2022",
+  "autores": [
+   "Eric R. Anschuetz",
+   "Bobak T. Kiani"
+  ],
+  "titulo": "Beyond Barren Plateaus: Quantum Variational Algorithms Are Swamped With Traps",
+  "doi": "10.1038/s41467-022-35364-5",
+  "periodico": "Nat. Commun. 13, 7760 (2022)",
+  "arquivo": "2022_Anschuetz_2205.05786.pdf"
+ },
+ {
+  "arxiv": "2201.09866",
+  "versao": "2201.09866v2",
+  "ano": "2022",
+  "autores": [
+   "Ewout van den Berg",
+   "Zlatko K. Minev",
+   "Abhinav Kandala",
+   "Kristan Temme"
+  ],
+  "titulo": "Probabilistic error cancellation with sparse Pauli-Lindblad models on noisy quantum processors",
+  "doi": "10.1038/s41567-023-02042-2",
+  "periodico": null,
+  "arquivo": "2022_Berg_2201.09866.pdf"
+ },
+ {
+  "arxiv": "2210.00921",
+  "versao": "2210.00921v3",
+  "ano": "2022",
+  "autores": [
+   "Zhenyu Cai",
+   "Ryan Babbush",
+   "Simon C. Benjamin",
+   "Suguru Endo",
+   "William J. Huggins",
+   "Ying Li",
+   "Jarrod R. McClean",
+   "Thomas E. O'Brien"
+  ],
+  "titulo": "Quantum Error Mitigation",
+  "doi": "10.1103/RevModPhys.95.045005",
+  "periodico": null,
+  "arquivo": "2022_Cai_2210.00921.pdf"
+ },
+ {
+  "arxiv": "2205.06217",
+  "versao": "2205.06217v1",
+  "ano": "2022",
+  "autores": [
+   "Johannes Jakob Meyer",
+   "Marian Mularski",
+   "Elies Gil-Fuster",
+   "Antonio Anna Mele",
+   "Francesco Arzani",
+   "Alissa Wilms",
+   "Jens Eisert"
+  ],
+  "titulo": "Exploiting symmetry in variational quantum machine learning",
+  "doi": "10.1103/PRXQuantum.4.010328",
+  "periodico": "PRX Quantum 4, 010328 (2023)",
+  "arquivo": "2022_Meyer_2205.06217.pdf"
+ },
+ {
+  "arxiv": "2203.06174",
+  "versao": "2203.06174v1",
+  "ano": "2022",
+  "autores": [
+   "John Napp"
+  ],
+  "titulo": "Quantifying the barren plateau phenomenon for a model of unstructured variational ansätze",
+  "doi": null,
+  "periodico": null,
+  "arquivo": "2022_Napp_2203.06174.pdf"
+ },
+ {
+  "arxiv": "2312.09121",
+  "versao": "2312.09121v3",
+  "ano": "2023",
+  "autores": [
+   "M. Cerezo",
+   "Martin Larocca",
+   "Diego García-Martín",
+   "N. L. Diaz",
+   "Paolo Braccia",
+   "Enrico Fontana",
+   "Manuel S. Rudolph",
+   "Pablo Bermejo",
+   "Aroosa Ijaz",
+   "Supanut Thanasilp",
+   "Eric R. Anschuetz",
+   "Zoë Holmes"
+  ],
+  "titulo": "Does provable absence of barren plateaus imply classical simulability?",
+  "doi": "10.1038/s41467-025-63099-6",
+  "periodico": "Nature Communications 16, 7907 (2025)",
+  "arquivo": "2023_Cerezo_2312.09121.pdf"
+ },
+ {
+  "arxiv": "2310.11505",
+  "versao": "2310.11505v1",
+  "ano": "2023",
+  "autores": [
+   "N. L. Diaz",
+   "Diego García-Martín",
+   "Sujay Kazi",
+   "Martin Larocca",
+   "M. Cerezo"
+  ],
+  "titulo": "Showcasing a Barren Plateau Theory Beyond the Dynamical Lie Algebra",
+  "doi": null,
+  "periodico": null,
+  "arquivo": "2023_Diaz_2310.11505.pdf"
+ },
+ {
+  "arxiv": "2306.16659",
+  "versao": "2306.16659v1",
+  "ano": "2023",
+  "autores": [
+   "Bill Fefferman",
+   "Soumik Ghosh",
+   "Michael Gullans",
+   "Kohdai Kuroiwa",
+   "Kunal Sharma"
+  ],
+  "titulo": "Effect of non-unital noise on random circuit sampling",
+  "doi": null,
+  "periodico": null,
+  "arquivo": "2023_Fefferman_2306.16659.pdf"
+ },
+ {
+  "arxiv": "2309.07902",
+  "versao": "2309.07902v4",
+  "ano": "2023",
+  "autores": [
+   "Enrico Fontana",
+   "Dylan Herman",
+   "Shouvanik Chakrabarti",
+   "Niraj Kumar",
+   "Romina Yalovetzky",
+   "Jamie Heredge",
+   "Shree Hari Sureshbabu",
+   "Marco Pistoia"
+  ],
+  "titulo": "The Adjoint Is All You Need: Characterizing Barren Plateaus in Quantum Ansätze",
+  "doi": "10.1038/s41467-024-49910-w",
+  "periodico": "Nat Commun 15, 7171 (2024)",
+  "arquivo": "2023_Fontana_2309.07902.pdf"
+ },
+ {
+  "arxiv": "2308.01432",
+  "versao": "2308.01432v2",
+  "ano": "2023",
+  "autores": [
+   "Matthew L. Goh",
+   "Martin Larocca",
+   "Lukasz Cincio",
+   "M. Cerezo",
+   "Frédéric Sauvage"
+  ],
+  "titulo": "Lie-algebraic classical simulations for quantum computing",
+  "doi": "10.1103/3y65-f5w6",
+  "periodico": "Phys. Rev. Research 7, 033266 (2025)",
+  "arquivo": "2023_Goh_2308.01432.pdf"
+ },
+ {
+  "arxiv": "2304.13878",
+  "versao": "2304.13878v2",
+  "ano": "2023",
+  "autores": [
+   "X. Mi",
+   "A. A. Michailidis",
+   "S. Shabani",
+   "K. C. Miao",
+   "P. V. Klimov",
+   "J. Lloyd",
+   "E. Rosenberg",
+   "R. Acharya",
+   "I. Aleiner",
+   "T. I. Andersen",
+   "M. Ansmann",
+   "F. Arute",
+   "K. Arya",
+   "A. Asfaw",
+   "J. Atalaya",
+   "J. C. Bardin",
+   "A. Bengtsson",
+   "G. Bortoli",
+   "A. Bourassa",
+   "J. Bovaird",
+   "L. Brill",
+   "M. Broughton",
+   "B. B. Buckley",
+   "D. A. Buell",
+   "T. Burger",
+   "B. Burkett",
+   "N. Bushnell",
+   "Z. Chen",
+   "B. Chiaro",
+   "D. Chik",
+   "C. Chou",
+   "J. Cogan",
+   "R. Collins",
+   "P. Conner",
+   "W. Courtney",
+   "A. L. Crook",
+   "B. Curtin",
+   "A. G. Dau",
+   "D. M. Debroy",
+   "A. Del Toro Barba",
+   "S. Demura",
+   "A. Di Paolo",
+   "I. K. Drozdov",
+   "A. Dunsworth",
+   "C. Erickson",
+   "L. Faoro",
+   "E. Farhi",
+   "R. Fatemi",
+   "V. S. Ferreira",
+   "L. F. Burgos E. Forati",
+   "A. G. Fowler",
+   "B. Foxen",
+   "E. Genois",
+   "W. Giang",
+   "C. Gidney",
+   "D. Gilboa",
+   "M. Giustina",
+   "R. Gosula",
+   "J. A. Gross",
+   "S. Habegger",
+   "M. C. Hamilton",
+   "M. Hansen",
+   "M. P. Harrigan",
+   "S. D. Harrington",
+   "P. Heu",
+   "M. R. Hoffmann",
+   "S. Hong",
+   "T. Huang",
+   "A. Huff",
+   "W. J. Huggins",
+   "L. B. Ioffe",
+   "S. V. Isakov",
+   "J. Iveland",
+   "E. Jeffrey",
+   "Z. Jiang",
+   "C. Jones",
+   "P. Juhas",
+   "D. Kafri",
+   "K. Kechedzhi",
+   "T. Khattar",
+   "M. Khezri",
+   "M. Kieferova",
+   "S. Kim",
+   "A. Kitaev",
+   "A. R. Klots",
+   "A. N. Korotkov",
+   "F. Kostritsa",
+   "J. M. Kreikebaum",
+   "D. Landhuis",
+   "P. Laptev",
+   "K. -M. Lau",
+   "L. Laws",
+   "J. Lee",
+   "K. W. Lee",
+   "Y. D. Lensky",
+   "B. J. Lester",
+   "A. T. Lill",
+   "W. Liu",
+   "A. Locharla",
+   "F. D. Malone",
+   "O. Martin",
+   "J. R. McClean",
+   "M. McEwen",
+   "A. Mieszala",
+   "S. Montazeri",
+   "A. Morvan",
+   "R. Movassagh",
+   "W. Mruczkiewicz",
+   "M. Neeley",
+   "C. Neill",
+   "A. Nersisyan",
+   "M. Newman",
+   "J. H. Ng",
+   "A. Nguyen",
+   "M. Nguyen",
+   "M. Y. Niu",
+   "T. E. OBrien",
+   "A. Opremcak",
+   "A. Petukhov",
+   "R. Potter",
+   "L. P. Pryadko",
+   "C. Quintana",
+   "C. Rocque",
+   "N. C. Rubin",
+   "N. Saei",
+   "D. Sank",
+   "K. Sankaragomathi",
+   "K. J. Satzinger",
+   "H. F. Schurkus",
+   "C. Schuster",
+   "M. J. Shearn",
+   "A. Shorter",
+   "N. Shutty",
+   "V. Shvarts",
+   "J. Skruzny",
+   "W. C. Smith",
+   "R. Somma",
+   "G. Sterling",
+   "D. Strain",
+   "M. Szalay",
+   "A. Torres",
+   "G. Vidal",
+   "B. Villalonga",
+   "C. V. Heidweiller",
+   "T. White",
+   "B. W. K. Woo",
+   "C. Xing",
+   "Z. J. Yao",
+   "P. Yeh",
+   "J. Yoo",
+   "G. Young",
+   "A. Zalcman",
+   "Y. Zhang",
+   "N. Zhu",
+   "N. Zobrist",
+   "H. Neven",
+   "R. Babbush",
+   "D. Bacon",
+   "S. Boixo",
+   "J. Hilton",
+   "E. Lucero",
+   "A. Megrant",
+   "J. Kelly",
+   "Y. Chen",
+   "P. Roushan",
+   "V. Smelyanskiy",
+   "D. A. Abanin"
+  ],
+  "titulo": "Stable Quantum-Correlated Many Body States through Engineered Dissipation",
+  "doi": "10.1126/science.adh9932",
+  "periodico": "Science 383, 1332-1337 (2024)",
+  "arquivo": "2023_Mi_2304.13878.pdf"
+ },
+ {
+  "arxiv": "2309.09342",
+  "versao": "2309.09342v3",
+  "ano": "2023",
+  "autores": [
+   "Michael Ragone",
+   "Bojko N. Bakalov",
+   "Frédéric Sauvage",
+   "Alexander F. Kemper",
+   "Carlos Ortiz Marrero",
+   "Martin Larocca",
+   "M. Cerezo"
+  ],
+  "titulo": "A Lie Algebraic Theory of Barren Plateaus for Deep Parameterized Quantum Circuits",
+  "doi": "10.1038/s41467-024-49909-3",
+  "periodico": "Nature Communications 15, 7172 (2024)",
+  "arquivo": "2023_Ragone_2309.09342.pdf"
+ },
+ {
+  "arxiv": "2310.15037",
+  "versao": "2310.15037v2",
+  "ano": "2023",
+  "autores": [
+   "Antonio Sannia",
+   "Francesco Tacchino",
+   "Ivano Tavernelli",
+   "Gian Luca Giorgi",
+   "Roberta Zambrini"
+  ],
+  "titulo": "Engineered dissipation to mitigate barren plateaus",
+  "doi": "10.1038/s41534-024-00875-0",
+  "periodico": "npj Quantum Information 10, 81 (2024)",
+  "arquivo": "2023_Sannia_2310.15037.pdf"
+ },
+ {
+  "arxiv": "2310.08405",
+  "versao": "2310.08405v3",
+  "ano": "2023",
+  "autores": [
+   "Marco Schumann",
+   "Frank K. Wilhelm",
+   "Alessandro Ciani"
+  ],
+  "titulo": "Emergence of noise-induced barren plateaus in arbitrary layered noise models",
+  "doi": "10.1088/2058-9565/ad6285",
+  "periodico": "Quantum Sci. Technol., Volume 9, Number 4, (2024) 045019",
+  "arquivo": "2023_Schumann_2310.08405.pdf"
+ },
+ {
+  "arxiv": "2308.00044",
+  "versao": "2308.00044v2",
+  "ano": "2023",
+  "autores": [
+   "Giuseppe Scriva",
+   "Nikita Astrakhantsev",
+   "Sebastiano Pilati",
+   "Guglielmo Mazzola"
+  ],
+  "titulo": "Challenges of variational quantum optimization with measurement shot noise",
+  "doi": "10.1103/PhysRevA.109.032408",
+  "periodico": "Phys. Rev. A 109, 032408 (2024)",
+  "arquivo": "2023_Scriva_2308.00044.pdf"
+ },
+ {
+  "arxiv": "2309.05690",
+  "versao": "2309.05690v2",
+  "ano": "2023",
+  "autores": [
+   "Roeland Wiersema",
+   "Efekan Kökcü",
+   "Alexander F. Kemper",
+   "Bojko N. Bakalov"
+  ],
+  "titulo": "Classification of dynamical Lie algebras for translation-invariant 2-local spin systems in one dimension",
+  "doi": "10.1038/s41534-024-00900-2",
+  "periodico": "npj Quantum Information 10, 110 (2024)",
+  "arquivo": "2023_Wiersema_2309.05690.pdf"
+ },
+ {
+  "arxiv": "2411.05760",
+  "versao": "2411.05760v3",
+  "ano": "2024",
+  "autores": [
+   "Abhinav Deshpande",
+   "Marcel Hinsche",
+   "Khadijeh Najafi",
+   "Kunal Sharma",
+   "Ryan Sweke",
+   "Christa Zoufal"
+  ],
+  "titulo": "Dynamic parameterized quantum circuits: expressive and barren-plateau free",
+  "doi": null,
+  "periodico": null,
+  "arquivo": "2024_Deshpande_2411.05760.pdf"
+ },
+ {
+  "arxiv": "2405.08810",
+  "versao": "2405.08810v3",
+  "ano": "2024",
+  "autores": [
+   "Ali Javadi-Abhari",
+   "Matthew Treinish",
+   "Kevin Krsulich",
+   "Christopher J. Wood",
+   "Jake Lishman",
+   "Julien Gacon",
+   "Simon Martiel",
+   "Paul D. Nation",
+   "Lev S. Bishop",
+   "Andrew W. Cross",
+   "Blake R. Johnson",
+   "Jay M. Gambetta"
+  ],
+  "titulo": "Quantum computing with Qiskit",
+  "doi": null,
+  "periodico": null,
+  "arquivo": "2024_Javadi-Abhari_2405.08810.pdf"
+ },
+ {
+  "arxiv": "2405.00781",
+  "versao": "2405.00781v2",
+  "ano": "2024",
+  "autores": [
+   "Martin Larocca",
+   "Supanut Thanasilp",
+   "Samson Wang",
+   "Kunal Sharma",
+   "Jacob Biamonte",
+   "Patrick J. Coles",
+   "Lukasz Cincio",
+   "Jarrod R. McClean",
+   "Zoë Holmes",
+   "M. Cerezo"
+  ],
+  "titulo": "Barren Plateaus in Variational Quantum Computing",
+  "doi": "10.1038/s42254-025-00813-9",
+  "periodico": "Nature Reviews Physics 7, 174-189 (2025)",
+  "arquivo": "2024_Larocca_2405.00781.pdf"
+ },
+ {
+  "arxiv": "2403.13927",
+  "versao": "2403.13927v3",
+  "ano": "2024",
+  "autores": [
+   "Antonio Anna Mele",
+   "Armando Angrisani",
+   "Soumik Ghosh",
+   "Sumeet Khatri",
+   "Jens Eisert",
+   "Daniel Stilck França",
+   "Yihui Quek"
+  ],
+  "titulo": "Noise-induced shallow circuits and absence of barren plateaus",
+  "doi": "10.1038/s41567-026-03245-z",
+  "periodico": "Nature Physics 22, 751 (2026)",
+  "arquivo": "2024_Mele_2403.13927.pdf"
+ },
+ {
+  "arxiv": "2402.08721",
+  "versao": "2402.08721v6",
+  "ano": "2024",
+  "autores": [
+   "P. Singkanipa",
+   "D. A. Lidar"
+  ],
+  "titulo": "Beyond unital noise in variational quantum algorithms: noise-induced barren plateaus and limit sets",
+  "doi": "10.22331/q-2025-01-30-1617",
+  "periodico": "Quantum 9, 1617 (2025)",
+  "arquivo": "2024_Singkanipa_2402.08721.pdf"
+ },
+ {
+  "arxiv": "2501.13101",
+  "versao": "2501.13101v2",
+  "ano": "2025",
+  "autores": [
+   "Armando Angrisani",
+   "Antonio A. Mele",
+   "Manuel S. Rudolph",
+   "M. Cerezo",
+   "Zoë Holmes"
+  ],
+  "titulo": "Simulating quantum circuits with arbitrary local noise using Pauli Propagation",
+  "doi": "10.1103/fb28-wlv2",
+  "periodico": "PRX Quantum 7, 020313 (2026)",
+  "arquivo": "2025_Angrisani_2501.13101.pdf"
+ }
+]

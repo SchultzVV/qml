@@ -1,0 +1,35 @@
+[project]
+name = "qml"
+version = "0.2.0"
+description = "Laboratório de Quantum Machine Learning: treinabilidade de circuitos variacionais, canais de Kraus e dissipação projetada"
+requires-python = ">=3.12,<3.13"   # o mitiq 1.1 declara suporte só a 3.11 e 3.12
+dependencies = [
+    "numpy (>=2.2,<2.3)",
+    "scipy (>=1.17,<2.0)",
+    "pandas (>=2.3,<3.0)",
+    "pyarrow (>=26.0)",
+    "matplotlib (>=3.11,<4.0)",
+    "pennylane (>=0.45.1,<0.46)",
+    "pennylane-lightning (>=0.45.0,<0.46)",
+]
+
+[tool.poetry]
+package-mode = false               # repositório de notebooks, não um pacote instalável
+
+[tool.poetry.group.notebook.dependencies]
+jupyterlab = ">=4.7"
+nbconvert = ">=7.18"
+ipykernel = ">=7.4"
+
+[tool.poetry.group.hardware.dependencies]
+qiskit = ">=2.6,<3.0"
+qiskit-aer = ">=0.17"
+qiskit-ibm-runtime = ">=0.45"
+pennylane-qiskit = ">=0.45.1,<0.46"
+amazon-braket-sdk = ">=1.128"
+amazon-braket-pennylane-plugin = ">=1.36"
+mitiq = ">=1.1"
+
+[build-system]
+requires = ["poetry-core>=2.0"]
+build-backend = "poetry.core.masonry.api"

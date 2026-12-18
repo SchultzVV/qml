@@ -1,0 +1,68 @@
+# Bibliografia
+
+60 artigos, todos baixados do arXiv (versão indicada) e conferidos contra a API de metadados do arXiv em 17/12/2026. `metadados.json` traz autores completos, DOI e referência do periódico quando o arXiv os informa.
+
+Os PDFs são as versões de preprint. O arXiv concede licença de distribuição ao próprio arXiv; a redistribuição pública depende da licença de cada artigo. Mantenha este repositório privado ou remova a pasta antes de publicá-lo.
+
+| Experimentos | Ano | Autores | Título | arXiv | Arquivo |
+|---|---|---|---|---|---|
+| H | 2008 | B. Kraus et al. | Preparation of Entangled States by Quantum Markov Processes | [0803.1463v3](https://arxiv.org/abs/0803.1463) | [2008_Kraus_0803.1463.pdf](2008_Kraus_0803.1463.pdf) |
+| H | 2008 | Frank Verstraete et al. | Quantum computation, quantum state engineering, and quantum phase transitions driven by dissipation | [0803.1447v2](https://arxiv.org/abs/0803.1447) | [2008_Verstraete_0803.1447.pdf](2008_Verstraete_0803.1447.pdf) |
+| B | 2013 | Alberto Peruzzo et al. | A variational eigenvalue solver on a quantum processor | [1304.3061v1](https://arxiv.org/abs/1304.3061) | [2013_Peruzzo_1304.3061.pdf](2013_Peruzzo_1304.3061.pdf) |
+| F | 2014 | Edward Farhi et al. | A Quantum Approximate Optimization Algorithm | [1411.4028v1](https://arxiv.org/abs/1411.4028) | [2014_Farhi_1411.4028.pdf](2014_Farhi_1411.4028.pdf) |
+| B | 2015 | Jarrod R. McClean et al. | The theory of variational hybrid quantum-classical algorithms | [1509.04279v1](https://arxiv.org/abs/1509.04279) | [2015_McClean_1509.04279.pdf](2015_McClean_1509.04279.pdf) |
+| C, F | 2015 | D. Wecker et al. | Towards Practical Quantum Variational Algorithms | [1507.08969v2](https://arxiv.org/abs/1507.08969) | [2015_Wecker_1507.08969.pdf](2015_Wecker_1507.08969.pdf) |
+| J | 2016 | Kristan Temme et al. | Error mitigation for short-depth quantum circuits | [1612.02058v3](https://arxiv.org/abs/1612.02058) | [2016_Temme_1612.02058.pdf](2016_Temme_1612.02058.pdf) |
+| B, F | 2017 | Abhinav Kandala et al. | Hardware-efficient Variational Quantum Eigensolver for Small Molecules and Quantum Magnets | [1704.05018v2](https://arxiv.org/abs/1704.05018) | [2017_Kandala_1704.05018.pdf](2017_Kandala_1704.05018.pdf) |
+| K | 2018 | Ville Bergholm et al. | PennyLane: Automatic differentiation of hybrid quantum-classical computations | [1811.04968v4](https://arxiv.org/abs/1811.04968) | [2018_Bergholm_1811.04968.pdf](2018_Bergholm_1811.04968.pdf) |
+| G | 2018 | Harper R. Grimsley et al. | An adaptive variational algorithm for exact molecular simulations on a quantum computer | [1812.11173v2](https://arxiv.org/abs/1812.11173) | [2018_Grimsley_1812.11173.pdf](2018_Grimsley_1812.11173.pdf) |
+| F | 2018 | Wen Wei Ho e Timothy H. Hsieh | Efficient variational simulation of non-trivial quantum states | [1803.00026v4](https://arxiv.org/abs/1803.00026) | [2018_Ho_1803.00026.pdf](2018_Ho_1803.00026.pdf) |
+| D, I | 2018 | Jarrod R. McClean et al. | Barren plateaus in quantum neural network training landscapes | [1803.11173v1](https://arxiv.org/abs/1803.11173) | [2018_McClean_1803.11173.pdf](2018_McClean_1803.11173.pdf) |
+| A | 2018 | Kosuke Mitarai et al. | Quantum Circuit Learning | [1803.00745v3](https://arxiv.org/abs/1803.00745) | [2018_Mitarai_1803.00745.pdf](2018_Mitarai_1803.00745.pdf) |
+| A | 2018 | Maria Schuld et al. | Evaluating analytic gradients on quantum hardware | [1811.11184v1](https://arxiv.org/abs/1811.11184) | [2018_Schuld_1811.11184.pdf](2018_Schuld_1811.11184.pdf) |
+| A | 2019 | Gavin E. Crooks | Gradients of parameterized quantum gates using the parameter-shift rule and gate decomposition | [1905.13311v1](https://arxiv.org/abs/1905.13311) | [2019_Crooks_1905.13311.pdf](2019_Crooks_1905.13311.pdf) |
+| C | 2019 | Bryan T. Gard et al. | Efficient Symmetry-Preserving State Preparation Circuits for the Variational Quantum Eigensolver Algorithm | [1904.10910v3](https://arxiv.org/abs/1904.10910) | [2019_Gard_1904.10910.pdf](2019_Gard_1904.10910.pdf) |
+| I | 2019 | Edward Grant et al. | An initialization strategy for addressing barren plateaus in parametrized quantum circuits | [1903.05076v3](https://arxiv.org/abs/1903.05076) | [2019_Grant_1903.05076.pdf](2019_Grant_1903.05076.pdf) |
+| A, J | 2019 | Jonas M. Kübler et al. | An Adaptive Optimizer for Measurement-Frugal Variational Algorithms | [1909.09083v3](https://arxiv.org/abs/1909.09083) | [2019_Kubler_1909.09083.pdf](2019_Kubler_1909.09083.pdf) |
+| C | 2019 | Kazuhiro Seki et al. | Symmetry-adapted variational quantum eigensolver | [1912.13146v2](https://arxiv.org/abs/1912.13146) | [2019_Seki_1912.13146.pdf](2019_Seki_1912.13146.pdf) |
+| B, J | 2019 | James Stokes et al. | Quantum Natural Gradient | [1909.02108v3](https://arxiv.org/abs/1909.02108) | [2019_Stokes_1909.02108.pdf](2019_Stokes_1909.02108.pdf) |
+| A | 2019 | Ryan Sweke et al. | Stochastic gradient descent for hybrid quantum-classical optimization | [1910.01155v3](https://arxiv.org/abs/1910.01155) | [2019_Sweke_1910.01155.pdf](2019_Sweke_1910.01155.pdf) |
+| G | 2019 | Ho Lun Tang et al. | qubit-ADAPT-VQE: An adaptive algorithm for constructing hardware-efficient ansatze on a quantum processor | [1911.10205v2](https://arxiv.org/abs/1911.10205) | [2019_Tang_1911.10205.pdf](2019_Tang_1911.10205.pdf) |
+| D | 2020 | Andrew Arrasmith et al. | Effect of barren plateaus on gradient-free optimization | [2011.12245v2](https://arxiv.org/abs/2011.12245) | [2020_Arrasmith_2011.12245.pdf](2020_Arrasmith_2011.12245.pdf) |
+| A | 2020 | Leonardo Banchi e Gavin E. Crooks | Measuring Analytic Gradients of General Quantum Evolution with the Stochastic Parameter Shift Rule | [2005.10299v2](https://arxiv.org/abs/2005.10299) | [2020_Banchi_2005.10299.pdf](2020_Banchi_2005.10299.pdf) |
+| D | 2020 | M. Cerezo et al. | Cost Function Dependent Barren Plateaus in Shallow Parametrized Quantum Circuits | [2001.00550v3](https://arxiv.org/abs/2001.00550) | [2020_Cerezo_2001.00550.pdf](2020_Cerezo_2001.00550.pdf) |
+| B | 2020 | M. Cerezo et al. | Variational Quantum Algorithms | [2012.09265v2](https://arxiv.org/abs/2012.09265) | [2020_Cerezo_2012.09265.pdf](2020_Cerezo_2012.09265.pdf) |
+| E | 2020 | Daniel Stilck Franca e Raul Garcia-Patron | Limitations of optimization algorithms on noisy quantum devices | [2009.05532v1](https://arxiv.org/abs/2009.05532) | [2020_Franca_2009.05532.pdf](2020_Franca_2009.05532.pdf) |
+| A, K | 2020 | Tyson Jones e Julien Gacon | Efficient calculation of gradients in classical simulations of variational quantum algorithms | [2009.02823v1](https://arxiv.org/abs/2009.02823) | [2020_Jones_2009.02823.pdf](2020_Jones_2009.02823.pdf) |
+| K | 2020 | Ryan LaRose et al. | Mitiq: A software package for error mitigation on noisy quantum computers | [2009.04417v4](https://arxiv.org/abs/2009.04417) | [2020_LaRose_2009.04417.pdf](2020_LaRose_2009.04417.pdf) |
+| A | 2020 | Andrea Mari et al. | Estimating the gradient and higher-order derivatives on quantum hardware | [2008.06517v2](https://arxiv.org/abs/2008.06517) | [2020_Mari_2008.06517.pdf](2020_Mari_2008.06517.pdf) |
+| D | 2020 | Alexey Uvarov e Jacob Biamonte | On barren plateaus and cost function locality in variational quantum algorithms | [2011.10530v2](https://arxiv.org/abs/2011.10530) | [2020_Uvarov_2011.10530.pdf](2020_Uvarov_2011.10530.pdf) |
+| E, I | 2020 | Samson Wang et al. | Noise-Induced Barren Plateaus in Variational Quantum Algorithms | [2007.14384v6](https://arxiv.org/abs/2007.14384) | [2020_Wang_2007.14384.pdf](2020_Wang_2007.14384.pdf) |
+| C, F | 2020 | Roeland Wiersema et al. | Exploring entanglement and optimization within the Hamiltonian Variational Ansatz | [2008.02941v2](https://arxiv.org/abs/2008.02941) | [2020_Wiersema_2008.02941.pdf](2020_Wiersema_2008.02941.pdf) |
+| B | 2021 | Lennart Bittel e Martin Kliesch | Training variational quantum algorithms is NP-hard | [2101.07267v2](https://arxiv.org/abs/2101.07267) | [2021_Bittel_2101.07267.pdf](2021_Bittel_2101.07267.pdf) |
+| D | 2021 | Zoë Holmes et al. | Connecting ansatz expressibility to gradient magnitudes and barren plateaus | [2101.02138v2](https://arxiv.org/abs/2101.02138) | [2021_Holmes_2101.02138.pdf](2021_Holmes_2101.02138.pdf) |
+| F | 2021 | Martin Larocca et al. | Diagnosing Barren Plateaus with Tools from Quantum Optimal Control | [2105.14377v3](https://arxiv.org/abs/2105.14377) | [2021_Larocca_2105.14377.pdf](2021_Larocca_2105.14377.pdf) |
+| B | 2021 | Jules Tilly et al. | The Variational Quantum Eigensolver: a review of methods and best practices | [2111.05176v3](https://arxiv.org/abs/2111.05176) | [2021_Tilly_2111.05176.pdf](2021_Tilly_2111.05176.pdf) |
+| A | 2021 | David Wierichs et al. | General parameter-shift rules for quantum gradients | [2107.12390v3](https://arxiv.org/abs/2107.12390) | [2021_Wierichs_2107.12390.pdf](2021_Wierichs_2107.12390.pdf) |
+| B, J | 2022 | Eric R. Anschuetz e Bobak T. Kiani | Beyond Barren Plateaus: Quantum Variational Algorithms Are Swamped With Traps | [2205.05786v2](https://arxiv.org/abs/2205.05786) | [2022_Anschuetz_2205.05786.pdf](2022_Anschuetz_2205.05786.pdf) |
+| J | 2022 | Ewout van den Berg et al. | Probabilistic error cancellation with sparse Pauli-Lindblad models on noisy quantum processors | [2201.09866v2](https://arxiv.org/abs/2201.09866) | [2022_Berg_2201.09866.pdf](2022_Berg_2201.09866.pdf) |
+| J | 2022 | Zhenyu Cai et al. | Quantum Error Mitigation | [2210.00921v3](https://arxiv.org/abs/2210.00921) | [2022_Cai_2210.00921.pdf](2022_Cai_2210.00921.pdf) |
+| C | 2022 | Johannes Jakob Meyer et al. | Exploiting symmetry in variational quantum machine learning | [2205.06217v1](https://arxiv.org/abs/2205.06217) | [2022_Meyer_2205.06217.pdf](2022_Meyer_2205.06217.pdf) |
+| D | 2022 | John Napp | Quantifying the barren plateau phenomenon for a model of unstructured variational ansätze | [2203.06174v1](https://arxiv.org/abs/2203.06174) | [2022_Napp_2203.06174.pdf](2022_Napp_2203.06174.pdf) |
+| G, I | 2023 | M. Cerezo et al. | Does provable absence of barren plateaus imply classical simulability? | [2312.09121v3](https://arxiv.org/abs/2312.09121) | [2023_Cerezo_2312.09121.pdf](2023_Cerezo_2312.09121.pdf) |
+| G | 2023 | N. L. Diaz et al. | Showcasing a Barren Plateau Theory Beyond the Dynamical Lie Algebra | [2310.11505v1](https://arxiv.org/abs/2310.11505) | [2023_Diaz_2310.11505.pdf](2023_Diaz_2310.11505.pdf) |
+| E | 2023 | Bill Fefferman et al. | Effect of non-unital noise on random circuit sampling | [2306.16659v1](https://arxiv.org/abs/2306.16659) | [2023_Fefferman_2306.16659.pdf](2023_Fefferman_2306.16659.pdf) |
+| G | 2023 | Enrico Fontana et al. | The Adjoint Is All You Need: Characterizing Barren Plateaus in Quantum Ansätze | [2309.07902v4](https://arxiv.org/abs/2309.07902) | [2023_Fontana_2309.07902.pdf](2023_Fontana_2309.07902.pdf) |
+| G | 2023 | Matthew L. Goh et al. | Lie-algebraic classical simulations for quantum computing | [2308.01432v2](https://arxiv.org/abs/2308.01432) | [2023_Goh_2308.01432.pdf](2023_Goh_2308.01432.pdf) |
+| H | 2023 | X. Mi et al. | Stable Quantum-Correlated Many Body States through Engineered Dissipation | [2304.13878v2](https://arxiv.org/abs/2304.13878) | [2023_Mi_2304.13878.pdf](2023_Mi_2304.13878.pdf) |
+| G, I | 2023 | Michael Ragone et al. | A Lie Algebraic Theory of Barren Plateaus for Deep Parameterized Quantum Circuits | [2309.09342v3](https://arxiv.org/abs/2309.09342) | [2023_Ragone_2309.09342.pdf](2023_Ragone_2309.09342.pdf) |
+| H, J | 2023 | Antonio Sannia et al. | Engineered dissipation to mitigate barren plateaus | [2310.15037v2](https://arxiv.org/abs/2310.15037) | [2023_Sannia_2310.15037.pdf](2023_Sannia_2310.15037.pdf) |
+| E | 2023 | Marco Schumann et al. | Emergence of noise-induced barren plateaus in arbitrary layered noise models | [2310.08405v3](https://arxiv.org/abs/2310.08405) | [2023_Schumann_2310.08405.pdf](2023_Schumann_2310.08405.pdf) |
+| I, J | 2023 | Giuseppe Scriva et al. | Challenges of variational quantum optimization with measurement shot noise | [2308.00044v2](https://arxiv.org/abs/2308.00044) | [2023_Scriva_2308.00044.pdf](2023_Scriva_2308.00044.pdf) |
+| G | 2023 | Roeland Wiersema et al. | Classification of dynamical Lie algebras for translation-invariant 2-local spin systems in one dimension | [2309.05690v2](https://arxiv.org/abs/2309.05690) | [2023_Wiersema_2309.05690.pdf](2023_Wiersema_2309.05690.pdf) |
+| H | 2024 | Abhinav Deshpande et al. | Dynamic parameterized quantum circuits: expressive and barren-plateau free | [2411.05760v3](https://arxiv.org/abs/2411.05760) | [2024_Deshpande_2411.05760.pdf](2024_Deshpande_2411.05760.pdf) |
+| K | 2024 | Ali Javadi-Abhari et al. | Quantum computing with Qiskit | [2405.08810v3](https://arxiv.org/abs/2405.08810) | [2024_Javadi-Abhari_2405.08810.pdf](2024_Javadi-Abhari_2405.08810.pdf) |
+| D | 2024 | Martin Larocca et al. | Barren Plateaus in Variational Quantum Computing | [2405.00781v2](https://arxiv.org/abs/2405.00781) | [2024_Larocca_2405.00781.pdf](2024_Larocca_2405.00781.pdf) |
+| E, I | 2024 | Antonio Anna Mele et al. | Noise-induced shallow circuits and absence of barren plateaus | [2403.13927v3](https://arxiv.org/abs/2403.13927) | [2024_Mele_2403.13927.pdf](2024_Mele_2403.13927.pdf) |
+| E, I | 2024 | P. Singkanipa e D. A. Lidar | Beyond unital noise in variational quantum algorithms: noise-induced barren plateaus and limit sets | [2402.08721v6](https://arxiv.org/abs/2402.08721) | [2024_Singkanipa_2402.08721.pdf](2024_Singkanipa_2402.08721.pdf) |
+| H | 2025 | Armando Angrisani et al. | Simulating quantum circuits with arbitrary local noise using Pauli Propagation | [2501.13101v2](https://arxiv.org/abs/2501.13101) | [2025_Angrisani_2501.13101.pdf](2025_Angrisani_2501.13101.pdf) |
